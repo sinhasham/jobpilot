@@ -1,0 +1,22 @@
+[
+  {"query": "python backend developer", "title_any": ["python", "backend", "back-end", "back end", "software engineer", "software developer"]},
+  {"query": "devops engineer with kubernetes and terraform", "title_any": ["devops", "sre", "site reliability", "platform", "cloud", "infrastructure"]},
+  {"query": "data scientist machine learning", "title_any": ["data scien", "machine learning", "ml engineer", "ai engineer", "artificial intelligence"]},
+  {"query": "data engineer ETL pipelines", "title_any": ["data engineer", "etl", "data platform", "analytics engineer", "big data"]},
+  {"query": "frontend react developer", "title_any": ["front", "react", "web developer", "javascript", "ui developer"]},
+  {"query": "full stack developer", "title_any": ["full stack", "full-stack", "fullstack"]},
+  {"query": "cloud engineer AWS", "title_any": ["cloud", "aws", "devops", "infrastructure", "solutions architect"]},
+  {"query": "cybersecurity analyst", "title_any": ["security", "cyber", "infosec", "soc analyst"]},
+  {"query": "QA automation engineer", "title_any": ["qa", "quality assurance", "test", "sdet"]},
+  {"query": "java backend developer", "title_any": ["java", "backend", "back-end", "software"]},
+  {"query": "mobile app developer iOS Android", "title_any": ["ios", "android", "mobile", "swift", "kotlin"]},
+  {"query": "database administrator SQL", "title_any": ["database", "dba", "sql", "data engineer"]},
+  {"query": "business analyst", "title_any": ["business analyst", "business intelligence", "analyst"]},
+  {"query": "technology product manager", "title_any": ["product manager", "product owner", "product"]},
+  {"query": "ui ux designer", "title_any": ["design", "ux", "ui "]},
+  {"query": "network engineer", "title_any": ["network", "infrastructure", "systems"]},
+  {"query": "technical support engineer", "title_any": ["support", "help desk", "service desk", "technical"]},
+  {"query": "site reliability engineer", "title_any": ["sre", "site reliability", "reliability", "devops", "platform"]},
+  {"query": "machine learning engineer NLP", "title_any": ["machine learning", "nlp", "ml ", "ai ", "data scien"]},
+  {"query": "software developer", "experience_level": "Entry level", "title_any": ["software", "developer", "engineer", "programmer"]}
+]

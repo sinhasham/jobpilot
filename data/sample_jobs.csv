@@ -1,0 +1,16 @@
+title,company,location,job_type,experience_level,description,url
+Python Backend Intern,Finlytics,Pune,internship,fresher,"Build REST APIs with FastAPI and PostgreSQL. Work on data pipelines, write SQL queries, and deploy services with Docker. Great for final-year students.",https://example.com/jobs/1
+LLM Engineer Intern,PromptLoop,Bengaluru,internship,fresher,"Build LLM-powered agents with tool use and RAG pipelines using embeddings and Python. Evaluate output quality and ship backend features.",https://example.com/jobs/2
+Cloud DevOps Engineer,NimbusWorks,Pune,full-time,junior,"Manage AWS infrastructure with Terraform, run Kubernetes clusters, build CI/CD with GitHub Actions and ArgoCD. Docker and Linux required.",https://example.com/jobs/3
+Data Scientist,InsightAI,Mumbai,full-time,mid,"Develop NLP models with PyTorch, build recommender systems, and work with SQL and Spark on large datasets.",https://example.com/jobs/4
+Frontend Developer,PixelCraft,Remote,full-time,junior,"Build responsive UIs with React and TypeScript. Collaborate with designers and consume REST APIs.",https://example.com/jobs/5
+Backend Engineer (Go),StreamBase,Gurugram,full-time,mid,"Design high-throughput services in Go with Kafka and Redis. PostgreSQL schema design and Kubernetes deployments.",https://example.com/jobs/6
+ML Engineer Intern,VisionNext,Hyderabad,internship,fresher,"Work on computer vision models in PyTorch. Data labeling pipelines, experiment tracking, and model evaluation.",https://example.com/jobs/7
+Software Engineer Intern,Elementa,Bengaluru,internship,fresher,"Python backend internship: APIs, SQL, semantic search with embeddings, and an LLM agent to help users find content.",https://example.com/jobs/8
+Cloud Support Associate,SkyOps,Pune,full-time,fresher,"Support Azure and AWS customers, troubleshoot deployments, write Python scripts for automation. Training provided.",https://example.com/jobs/9
+Platform Engineer,ShipFast,Remote,full-time,mid,"Build internal developer platform on Kubernetes with Terraform and ArgoCD. GitOps, observability, and security scanning.",https://example.com/jobs/10
+Data Engineer,PipelineHQ,Pune,full-time,junior,"Build ETL with Airflow and Spark, model data in PostgreSQL, and maintain pipelines on AWS.",https://example.com/jobs/11
+AI Research Intern,MindWorks,Remote,internship,fresher,"Research LLM reasoning, chain-of-thought prompting and retrieval-augmented generation. Python and PyTorch experience helpful.",https://example.com/jobs/12
+Full Stack Developer,ShopEasy,Pune,full-time,junior,"Django and React e-commerce platform. PostgreSQL, REST APIs, Docker, and AWS deployments.",https://example.com/jobs/13
+Security Engineer,GuardRail,Bengaluru,full-time,mid,"Cloud security on AWS and Azure, vulnerability scanning in CI/CD, Terraform policy-as-code and Kubernetes hardening.",https://example.com/jobs/14
+Backend Developer Intern,CartWave,Pune,internship,fresher,"Node and Python services, MongoDB and SQL databases, Git workflow, and API testing. Pune office, hybrid.",https://example.com/jobs/15

@@ -1,0 +1,7 @@
+.venv
+__pycache__
+*.pyc
+.env
+.git
+data/*.csv
+!data/sample_jobs.csv

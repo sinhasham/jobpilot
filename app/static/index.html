@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>JobPilot</title>
+<link rel="stylesheet" href="/static/app.css?v=2">
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark" data-icon="compass"></span>
+      <span class="brand-name">JobPilot</span>
+    </a>
+    <button class="saved-btn" id="savedBtn" type="button" aria-controls="drawer" aria-expanded="false">
+      <span data-icon="bookmark"></span>
+      <span>Saved</span>
+      <span class="saved-count" id="savedCount">0</span>
+    </button>
+  </div>
+</header>
+
+<main class="page">
+  <section class="intro" id="intro">
+    <h1>What job are you looking for?</h1>
+    <p class="lede">Say it the way you would to a friend. English, Hindi and Hinglish all work.</p>
+    <ul class="starters" id="starters"></ul>
+  </section>
+  <div class="log" id="log" role="log" aria-live="polite" aria-label="Conversation"></div>
+</main>
+
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Saved jobs" aria-hidden="true">
+  <div class="drawer-head">
+    <h2>Saved jobs</h2>
+    <button class="icon-btn" id="closeDrawer" type="button" aria-label="Close saved jobs" data-icon="close"></button>
+  </div>
+  <ol class="saved-list" id="savedList"></ol>
+  <p class="empty" id="savedEmpty">Nothing saved yet. Use Save on a listing to keep it here.</p>
+</aside>
+
+<form class="composer" id="form" autocomplete="off">
+  <div class="composer-inner">
+    <label class="sr-only" for="input">Describe the job you want</label>
+    <textarea id="input" rows="1" maxlength="1000" placeholder="Describe the role, skills or city"></textarea>
+    <button class="send" id="send" type="submit" aria-label="Send message" data-icon="send" disabled></button>
+  </div>
+  <p class="note">Results come only from the jobs in the index. Check each posting before you apply.</p>
+</form>
+
+<script src="/static/app.js?v=2" defer></script>
+</body>
+</html>

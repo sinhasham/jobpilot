@@ -1,0 +1,12 @@
+[
+  {"prompt": "Entry level python backend developer jobs", "expect_search": true},
+  {"prompt": "mujhe cloud devops ki job chahiye jisme kubernetes aur terraform ho", "expect_search": true},
+  {"prompt": "data engineer roles with SQL and Spark", "expect_search": true},
+  {"prompt": "show me machine learning jobs for freshers", "expect_search": true},
+  {"prompt": "frontend react developer roles", "expect_search": true},
+  {"prompt": "cybersecurity analyst jobs", "expect_search": true},
+  {"prompt": "meri skills python aur sql hain, kaunse data roles mere liye theek rahenge?", "expect_search": true},
+  {"prompt": "full stack developer contract roles", "expect_search": true},
+  {"prompt": "job chahiye", "expect_search": false},
+  {"prompt": "help me", "expect_search": false}
+]
